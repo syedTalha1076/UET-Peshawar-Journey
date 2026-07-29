@@ -1,6 +1,6 @@
 # 🎓 UET Peshawar Journey
 
-![UET Peshawar Journey Banner](./banner.png)
+![UET Peshawar Journey Banner](./Banner.png)
 
 > **Maintained & Created by:** **Syed Talha Ali Shah** ([@syedTalha1076](https://github.com/syedTalha1076))
 
